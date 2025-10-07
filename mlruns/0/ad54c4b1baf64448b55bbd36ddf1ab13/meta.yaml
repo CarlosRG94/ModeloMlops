@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/carli/my_mlops_project/mlruns/0/ad54c4b1baf64448b55bbd36ddf1ab13/artifacts
+end_time: 1759753731525
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ad54c4b1baf64448b55bbd36ddf1ab13
+run_name: skillful-crow-320
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759753731356
+status: 3
+tags: []
+user_id: carli

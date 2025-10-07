@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/carli/my_mlops_project/mlruns/0/a1b9136c36a64baa9c3ef2cf045beac7/artifacts
+end_time: 1759754621327
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: a1b9136c36a64baa9c3ef2cf045beac7
+run_name: nebulous-hare-658
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759754621180
+status: 3
+tags: []
+user_id: carli

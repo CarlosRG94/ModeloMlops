@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/carli/my_mlops_project/mlruns/0/d7390135397e40c7a1bf2339399f6495/artifacts
+end_time: 1759754004653
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d7390135397e40c7a1bf2339399f6495
+run_name: fortunate-skunk-936
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759754004509
+status: 3
+tags: []
+user_id: carli
